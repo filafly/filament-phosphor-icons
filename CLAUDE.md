@@ -9,6 +9,7 @@ This is a Filament Phosphor Icons package that provides Phosphor icon integratio
 ## Common Development Commands
 
 ### Code Quality
+- **Run tests**: `composer test` (PHPUnit + Testbench). The ship gate runs `npm test`, which runs composer update then PHPUnit.
 - **Lint PHP code**: `vendor/bin/pint` (uses Laravel Pint for code formatting)
 - **Install dependencies**: `composer install`
 
@@ -63,5 +64,5 @@ The enum-driven approach allows for:
 
 - The `Phosphor.php` enum file is extremely large (492KB+) - use `Read` with offset/limit or `Grep` to examine specific portions
 - Package uses local path dependency for `filafly/filament-icons` development
-- No test suite currently configured
+- `PhosphorIconsTest::test_every_filament_alias_is_mapped` fails when a new Filament release adds an alias: map it in `$iconMap` (as an alias string, since some `*IconAlias` constants only exist in later releases) with a regular-style icon that has all five other styles
 - Uses Laravel Pint for PHP code formatting
