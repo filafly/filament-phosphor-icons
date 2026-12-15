@@ -31,9 +31,20 @@
       "Filafly\\Icons\\Phosphor\\": "src/"
     }
   },
+  "autoload-dev": {
+    "psr-4": {
+      "Filafly\\Icons\\Phosphor\\Tests\\": "tests/"
+    }
+  },
   "minimum-stability": "stable",
   "prefer-stable": true,
   "require-dev": {
-    "laravel/pint": "^1.22"
+    "laravel/pint": "^1.22",
+    "orchestra/testbench": "^10.0 || ^11.0",
+    "phpunit/phpunit": "^11.5 || ^12.3"
+  },
+  "scripts": {
+    "test": "vendor/bin/phpunit",
+    "format": "vendor/bin/pint"
   }
 }
